@@ -24,3 +24,8 @@
 
 - Email : [zainabounouh9@gmail.com](mailto\:zainabounouh9@gmail.com)
 - GitHub : [github.com/zainabounouh](https://github.com/zainabounouh)
+
+## 🌐 Mon Portfolio
+
+Découvrez mon portfolio :
+[https://zainabounouh.github.io/](https://zainabounouh.github.io/)
